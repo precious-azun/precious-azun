@@ -2,6 +2,7 @@
 - *Founder* :    Neuro-HealthFocus (https://www.linkedin.com/company/neuro-healthfocus)
 - *Co-Founder* :    AIHealthSync (https://www.linkedin.com/company/aihealthsync)
 - 🌱 I’m currently training Predictive models
+- Building [NorthStar Care GRC](https://github.com/precious-azun/northstar-care-grc) portfolio on governance, privacy, vendor risk and AI governance
 - Calgary, AB, CA
 - My 3-year research journey at the University of Calgary [Research Thesis](https://ucalgary.scholaris.ca/items/48010bef-b9c9-4592-b62c-bb9e26135b27)
 - 👀 My published articles? [Click Here](https://medium.com/@preciousebiteazun)

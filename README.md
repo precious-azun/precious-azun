@@ -1,8 +1,6 @@
 MSc Biomedical with 6+ years in case management, data and research, now building NorthStar GRC for privacy, vendor risk and human checked AI in healthcare.
 
 - 👀 The application of Machine Learning to make the world a better place interests me
-- *Founder* :    Neuro-HealthFocus (https://www.linkedin.com/company/neuro-healthfocus)
-- *Co-Founder* :    AIHealthSync (https://www.linkedin.com/company/aihealthsync)
 - 🌱 I’m currently training Predictive models
 - Building [NorthStar Care GRC](https://github.com/precious-azun/northstar-care-grc) portfolio on governance, privacy, vendor risk and AI governance
 - Calgary, AB, CA

@@ -21,7 +21,7 @@ You can click the Preview link to take a look at your changes.
 ---
 | :calendar:Year | :blue_book:Project | Focus | Frameworks | :bookmark_tabs:Status |
 |---|---|---|---|---|
-| 2026 | [Precious People GRC](https://github.com/precious-azun/northstar-care-grc) | Week 1 page one: governance, privacy, vendor risk and AI governance, including shadow AI from staff use of Copilot and ChatGPT | ISO 27001, SOC 2, NIST, AI governance | :white_check_mark: Week 1 done, Weeks 2 to 12 in progress |
+| 2026 | [Precious People GRC Week 1](https://github.com/precious-azun/northstar-care-grc/blob/main/week-01/README.md) | Week 1 page one: governance, privacy, vendor risk and AI governance, including shadow AI from staff use of Copilot and ChatGPT | ISO 27001, SOC 2, NIST, AI governance | :white_check_mark: Week 1 done |
 
 ---
 :hospital: **HEALTHCARE PROJECTS** 

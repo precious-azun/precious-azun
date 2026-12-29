@@ -1,3 +1,5 @@
+MSc Biomedical with 6+ years in case management and research, now building NorthStar GRC for privacy, vendor risk and human checked AI in healthcare.
+
 - 👀 The application of Machine Learning to make the world a better place interests me
 - *Founder* :    Neuro-HealthFocus (https://www.linkedin.com/company/neuro-healthfocus)
 - *Co-Founder* :    AIHealthSync (https://www.linkedin.com/company/aihealthsync)

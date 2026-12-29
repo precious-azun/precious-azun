@@ -1,8 +1,8 @@
-MSc Biomedical with 6+ years in case management, data and research, now building NorthStar GRC for privacy, vendor risk and human checked AI in healthcare.
+MSc Biomedical with 6+ years in case management, data and research, now building Precious People GRC for privacy, vendor risk and human checked AI in healthcare.
 
 - 👀 The application of Machine Learning to make the world a better place interests me
 - 🌱 I’m currently training Predictive models
-- Building [NorthStar Care GRC](https://github.com/precious-azun/northstar-care-grc) portfolio on governance, privacy, vendor risk and AI governance
+- Building [Precious People GRC](https://github.com/precious-azun/northstar-care-grc) portfolio on governance, privacy, vendor risk and AI governance
 - Calgary, AB, CA
 - My 3-year research journey at the University of Calgary [Research Thesis](https://ucalgary.scholaris.ca/items/48010bef-b9c9-4592-b62c-bb9e26135b27)
 - 👀 My published articles? [Click Here](https://medium.com/@preciousebiteazun)
@@ -21,7 +21,7 @@ You can click the Preview link to take a look at your changes.
 ---
 | :calendar:Year | :blue_book:Project | Focus | Frameworks | :bookmark_tabs:Status |
 |---|---|---|---|---|
-| 2026 | [NorthStar Care GRC](https://github.com/precious-azun/northstar-care-grc) | Week 1 page one: governance, privacy, vendor risk and AI governance, including shadow AI from staff use of Copilot and ChatGPT | ISO 27001, SOC 2, NIST, AI governance | :white_check_mark: Week 1 done, Weeks 2 to 12 in progress |
+| 2026 | [Precious People GRC](https://github.com/precious-azun/northstar-care-grc) | Week 1 page one: governance, privacy, vendor risk and AI governance, including shadow AI from staff use of Copilot and ChatGPT | ISO 27001, SOC 2, NIST, AI governance | :white_check_mark: Week 1 done, Weeks 2 to 12 in progress |
 
 ---
 :hospital: **HEALTHCARE PROJECTS** 
